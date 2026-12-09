@@ -1,0 +1,16 @@
+name = "nuance-auth"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+[vars]
+GOOGLE_CLIENT_ID = "319954471485-7429i9ntb2fo2hpjevcu75c7tr7uq739.apps.googleusercontent.com"
+# 允許呼叫的網站來源，逗號分隔；只填網域，不含路徑與結尾斜線
+ALLOWED_ORIGINS = "https://YOUR-ACCOUNT.github.io"
+
+# 好友功能用的 D1 資料庫（資料表會在第一次使用時自動建立）
+[[d1_databases]]
+binding = "DB"
+database_name = "nuance"
+database_id = "貼上 npx wrangler d1 create nuance 產生的 id"
+
+# Client Secret 不要寫在這裡，請用： npx wrangler secret put GOOGLE_CLIENT_SECRET
